@@ -1,6 +1,6 @@
 <template>
   <!-- ==================== 导航栏 ==================== -->
-  <nav class="navbar header-jzrc" ref="navbarRef">
+  <nav class="header-jzrc" ref="navbarRef">
     <div class="navbar-inner">
         <a href="/" class="nav-logo">
             <img class="logo-image" src="/logo-gz-blackbg-48.jpg" alt="logo" />
@@ -60,7 +60,7 @@
   });
 </script>
 
-<style scoped>
+<style lang="scss">
 .header-jzrc {
   --primary: #1a6ff5;
   --primary-dark: #0d4eb3;
@@ -74,132 +74,131 @@
   --radius-sm: 8px;
   --transition: 0.28s cubic-bezier(0.4, 0, 0.2, 1);
   --transition-fast: 0.18s cubic-bezier(0.4, 0, 0.2, 1);
-}
 
-/* ============ 导航栏 ============ */
-.navbar {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    z-index: 1000;
-    background: rgba(255, 255, 255, 0.85);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border-bottom: 1px solid transparent;
-    transition: all var(--transition);
-    padding: 0 2rem;
-}
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid transparent;
+  transition: all var(--transition);
+  padding: 0 2rem;
 
-.navbar.scrolled {
+  &.scrolled {
     background: rgba(255, 255, 255, 0.95);
     border-bottom-color: var(--gray-200);
     box-shadow: var(--shadow-sm);
+
+    .navbar-inner {
+      height: 56px;
+    }
+  }
+
+  .navbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      transition: height var(--transition);
+  }
+
+  .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.35rem;
+      color: var(--dark);
+      letter-spacing: -0.02em;
+  }
+  .nav-logo .logo-icon {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, var(--primary), #3b8bff);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.2rem;
+      font-weight: 800;
+      flex-shrink: 0;
+      box-shadow: 0 4px 14px rgba(26, 111, 245, 0.35);
+  }
+  .nav-logo .logo-image {
+      height: 40px;
+      border-radius: var(--radius-sm);
+  }
+
+  .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 0.25rem;
+      align-items: center;
+  }
+  .nav-links a {
+      text-decoration: none;
+      color: var(--gray-700);
+      font-weight: 500;
+      font-size: 0.925rem;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      transition: all var(--transition-fast);
+      white-space: nowrap;
+      letter-spacing: -0.01em;
+  }
+  .nav-links a:hover {
+      color: var(--primary);
+      background: var(--primary-light);
+  }
+  .nav-cta-btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff !important;
+      font-weight: 600 !important;
+      padding: 0.55rem 1.4rem !important;
+      border-radius: 10px !important;
+      margin-left: 0.5rem;
+      transition: all var(--transition-fast) !important;
+      box-shadow: 0 4px 14px rgba(26, 111, 245, 0.3);
+      letter-spacing: -0.01em;
+  }
+  .nav-cta-btn:hover {
+      background: var(--primary-dark) !important;
+      box-shadow: 0 6px 20px rgba(26, 111, 245, 0.4) !important;
+      transform: translateY(-1px);
+      color: #fff !important;
+  }
+  
+  .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      color: var(--dark);
+      border-radius: 8px;
+      transition: background var(--transition-fast);
+  }
+  .mobile-menu-btn:hover {
+      background: var(--gray-100);
+  }
+  .mobile-menu-btn svg {
+      width: 24px;
+      height: 24px;
+  }
 }
 
-.navbar-inner {
-    max-width: 1280px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 68px;
-    transition: height var(--transition);
-}
-
-.navbar.scrolled .navbar-inner {
-    height: 56px;
-}
-
-.nav-logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    font-weight: 700;
-    font-size: 1.35rem;
-    color: var(--dark);
-    letter-spacing: -0.02em;
-}
-.nav-logo .logo-icon {
-    width: 40px;
-    height: 40px;
-    background: linear-gradient(135deg, var(--primary), #3b8bff);
-    border-radius: var(--radius-sm);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #fff;
-    font-size: 1.2rem;
-    font-weight: 800;
-    flex-shrink: 0;
-    box-shadow: 0 4px 14px rgba(26, 111, 245, 0.35);
-}
-.nav-logo .logo-image {
-    height: 40px;
-    border-radius: var(--radius-sm);
-}
-
-.nav-links {
-    display: flex;
-    list-style: none;
-    gap: 0.25rem;
-    align-items: center;
-}
-.nav-links a {
-    text-decoration: none;
-    color: var(--gray-700);
-    font-weight: 500;
-    font-size: 0.925rem;
-    padding: 0.5rem 1rem;
-    border-radius: 8px;
-    transition: all var(--transition-fast);
-    white-space: nowrap;
-    letter-spacing: -0.01em;
-}
-.nav-links a:hover {
-    color: var(--primary);
-    background: var(--primary-light);
-}
-.nav-cta-btn {
-    display: inline-block;
-    background: var(--primary);
-    color: #fff !important;
-    font-weight: 600 !important;
-    padding: 0.55rem 1.4rem !important;
-    border-radius: 10px !important;
-    margin-left: 0.5rem;
-    transition: all var(--transition-fast) !important;
-    box-shadow: 0 4px 14px rgba(26, 111, 245, 0.3);
-    letter-spacing: -0.01em;
-}
-.nav-cta-btn:hover {
-    background: var(--primary-dark) !important;
-    box-shadow: 0 6px 20px rgba(26, 111, 245, 0.4) !important;
-    transform: translateY(-1px);
-    color: #fff !important;
-}
-
-.mobile-menu-btn {
-    display: none;
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 8px;
-    color: var(--dark);
-    border-radius: 8px;
-    transition: background var(--transition-fast);
-}
-.mobile-menu-btn:hover {
-    background: var(--gray-100);
-}
-.mobile-menu-btn svg {
-    width: 24px;
-    height: 24px;
-}
 
 /* ============ 响应式 ============ */
 @media (max-width: 900px) {
+  .header-jzrc {
     .nav-links {
         display: none;
         position: absolute;
@@ -219,10 +218,11 @@
     .mobile-menu-btn {
         display: block;
     }
+  }
 }
 @media (max-width: 480px) {
-    .navbar {
-        padding: 0 1rem;
-    }
+  .header-jzrc {
+      padding: 0 1rem;
+  }
 }
 </style>

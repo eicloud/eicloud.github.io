@@ -37,7 +37,7 @@
     </footer>
 </template>
 
-<style scoped>
+<style lang="scss">
   /* ============ 页脚 ============ */
   .footer-jzrc {
     --primary: #1a6ff5;
@@ -72,72 +72,73 @@
     background: var(--gray-900);
     color: var(--gray-400);
     padding: 50px 2rem 30px;
-  }
-  .footer-inner {
-      max-width: 1280px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 3rem;
-      justify-content: space-between;
-  }
-  .footer-brand {
-      flex: 1 1 240px;
-  }
-  .footer-brand .logo-icon {
-      width: 36px;
-      height: 36px;
-      background: linear-gradient(135deg, var(--primary), #3b8bff);
-      border-radius: 8px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: #fff;
-      font-weight: 800;
-      font-size: 1rem;
-      margin-bottom: 1rem;
-  }
-  .footer-brand .logo-image {
-      height: 36px;
-      border-radius: 8px;
-      margin-bottom: 1rem;
-  }
-  .footer-brand h4 {
-      color: #fff;
-      font-weight: 700;
-      margin-bottom: 0.5rem;
-      letter-spacing: -0.01em;
-  }
-  .footer-links {
-      display: flex;
-      gap: 3rem;
-      flex-wrap: wrap;
-  }
-  .footer-col h5 {
-      color: #fff;
-      font-weight: 600;
-      margin-bottom: 0.8rem;
-      font-size: 0.9rem;
-      letter-spacing: -0.01em;
-  }
-  .footer-col a {
-      display: block;
-      color: var(--gray-400);
-      text-decoration: none;
-      font-size: 0.84rem;
-      padding: 0.25rem 0;
-      transition: color var(--transition-fast);
-  }
-  .footer-col a:hover {
-      color: #fff;
-  }
-  .footer-bottom {
-      max-width: 1280px;
-      margin: 2rem auto 0;
-      padding-top: 1.5rem;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      text-align: center;
-      font-size: 0.8rem;
-      color: var(--gray-500);
+
+    .footer-inner {
+        max-width: 1280px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 3rem;
+        justify-content: space-between;
+    }
+    .footer-brand {
+        flex: 1 1 240px;
+    }
+    .footer-brand .logo-icon {
+        width: 36px;
+        height: 36px;
+        background: linear-gradient(135deg, var(--primary), #3b8bff);
+        border-radius: 8px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-weight: 800;
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    .footer-brand .logo-image {
+        height: 36px;
+        border-radius: 8px;
+        margin-bottom: 1rem;
+    }
+    .footer-brand h4 {
+        color: #fff;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        letter-spacing: -0.01em;
+    }
+    .footer-links {
+        display: flex;
+        gap: 3rem;
+        flex-wrap: wrap;
+    }
+    .footer-col h5 {
+        color: #fff;
+        font-weight: 600;
+        margin-bottom: 0.8rem;
+        font-size: 0.9rem;
+        letter-spacing: -0.01em;
+    }
+    .footer-col a {
+        display: block;
+        color: var(--gray-400);
+        text-decoration: none;
+        font-size: 0.84rem;
+        padding: 0.25rem 0;
+        transition: color var(--transition-fast);
+    }
+    .footer-col a:hover {
+        color: #fff;
+    }
+    .footer-bottom {
+        max-width: 1280px;
+        margin: 2rem auto 0;
+        padding-top: 1.5rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        text-align: center;
+        font-size: 0.8rem;
+        color: var(--gray-500);
+    }
   }
 </style>
