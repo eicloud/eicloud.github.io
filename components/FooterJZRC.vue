@@ -12,9 +12,9 @@
                 <div class="footer-col">
                     <h5>服务项目</h5>
                     <a href="/#soft-develop">软件开发</a>
-                    <a href="/#services">IT咨询</a>
                     <a href="/corp-website/">网站建设</a>
                     <a href="/#services">企业组网</a>
+                    <a href="/cloud.html">极智云</a>
                 </div>
                 <div class="footer-col">
                     <h5>关于我们</h5>

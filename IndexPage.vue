@@ -92,7 +92,7 @@
                         <span class="tag">响应式设计</span>
                         <span class="tag">多语言站</span>
                     </div>
-                    <a href="/corp-website" class="card-link">
+                    <a href="/corp-website/" class="card-link">
                         了解详情
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                     </a>

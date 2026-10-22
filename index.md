@@ -9,4 +9,4 @@ description: 成都极智软创科技是专业软件企业服务商。提供开�
 import IndexPage from './IndexPage.vue';
 </script>
 
-<IndexPage/>
+<IndexPage />
