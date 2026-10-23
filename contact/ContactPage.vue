@@ -153,7 +153,7 @@
               </form>
             </div> -->
             <div class="panel reveal">
-              <iframe class="contact-form-iframe" 
+              <iframe class="contact-form-iframe" ref="contaceFormIframeRef"
                 src="https://cloud.eintelli.cn/public/form/1609033896654016512/submit?titleShow=false&borderShow=false&submitBtnText=提交留言&declarationShow=false" 
               />
             </div>
@@ -244,9 +244,28 @@
 </template>
 
 <script setup lang="ts">
+import { onBeforeMount, onBeforeUnmount, useTemplateRef } from 'vue';
 import JZRCLayout from '../components/JZRCLayout.vue';
 const mobile = '15928679486';
 const mail = 'juncke@163.com';
+
+const contaceFormIframeRef = useTemplateRef('contaceFormIframeRef');
+function onWindowMessage(event: MessageEvent) {
+  const { type, width, height } = event.data;
+  if (type === 'child-window-resize') {
+    console.debug('onContactFormFrameResize:', event);
+    // 留言表单frame大小改变
+    if (contaceFormIframeRef.value && contaceFormIframeRef.value.contentWindow === event.source) {
+      contaceFormIframeRef.value.style.height = `${height}px`;
+    }
+  }
+}
+onBeforeMount(() => {
+  window.addEventListener('message', onWindowMessage);
+});
+onBeforeUnmount(() => {
+  window.removeEventListener('message', onWindowMessage);
+});
 </script>
 
 <style lang="scss">
@@ -876,9 +895,9 @@ const mail = 'juncke@163.com';
     .footer-cols { gap: 36px; }
     .map-card { left: 14px; right: 14px; bottom: 14px; max-width: none; }
     .footer-top { flex-direction: column; gap: 32px; }
-    .contact-form-iframe {
-      height: 530px;
-    }
+    // .contact-form-iframe {
+    //   height: 700px;
+    // }
     .hero .wrap {
       flex-direction: column;
     }
