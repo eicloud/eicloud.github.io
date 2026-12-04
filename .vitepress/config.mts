@@ -155,7 +155,7 @@ export default defineConfig({
 
     footer: {
       message: '简单 智能 高效',
-      copyright: `Copyright © 2009-${new Date().getFullYear()} 极智云 为客户创造价值`
+      copyright: `Copyright © ${new Date().getFullYear()} 极智云 为客户创造价值`
     },
 
     search: {

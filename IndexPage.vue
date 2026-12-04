@@ -11,7 +11,7 @@
                 <p>深耕软件开发、官网建设、信息系统、企业组网与IT咨询，为企业提供一站式数字化解决方案，助力业务高效增长。</p>
                 <div class="hero-buttons">
                     <a href="#services" class="btn btn-primary">查看服务项目</a>
-                    <a href="#cta" class="btn btn-outline">预约演示</a>
+                    <a href="/contact/" class="btn btn-outline">预约演示</a>
                 </div>
             </div>
             <div class="hero-visual">

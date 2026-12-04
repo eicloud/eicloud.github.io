@@ -21,7 +21,7 @@
             <li><a href="/#process">合作流程</a></li>
             <li><a href="/contact/">联系方式</a></li>
             <li><a href="/cloud.html">极智云</a></li>
-            <li><a href="/#cta" class="nav-cta-btn">免费咨询</a></li>
+            <li><a href="/contact/" class="nav-cta-btn">免费咨询</a></li>
         </ul>
     </div>
   </nav>

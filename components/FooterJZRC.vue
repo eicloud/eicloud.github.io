@@ -32,7 +32,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            Copyright © 2009-{{new Date().getFullYear()}} 成都极智软创科技 为客户创造价值
+            Copyright © {{new Date().getFullYear()}} 成都极智软创科技 为客户创造价值
         </div>
     </footer>
 </template>
