@@ -208,7 +208,7 @@ export default defineConfig({
           }
         }
       },
-    }
+    },
     // search: {
     //   provider: 'local',
     //   options: {
@@ -239,4 +239,23 @@ export default defineConfig({
     hostname: 'https://www.eintelli.cn',
   },
 
+  vite: {
+    build: {
+      rollupOptions: {
+        output: {
+          assetFileNames: (assetInfo) => {
+            // 资源文件不保留原始文件名前缀，避免对中文图片名编码。
+            return 'assets/[hash][extname]';
+            // // 检测文件名是否包含中文字符
+            // if (/[\u4E00-\u9FA5]/.test(assetInfo.name || '')) {
+            //   // 中文名 → 仅使用哈希，彻底避开中文
+            //   return 'assets/[hash][extname]'
+            // }
+            // // 英文名 → 保留原名 + 哈希（也可按需调整）
+            // return 'assets/[name]-[hash][extname]'
+          },
+        },
+      },
+    }
+  },
 })
