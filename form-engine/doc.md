@@ -59,6 +59,13 @@ https://cloud.eintelli.cn
 <br/>
 <img src="./image/03-CRM-产品信息.png" class="pc-img"/>
 
+## 字段回收站
+可回收已删除的字段。
+<img src="./image/字段回收站-入口.png" class="pc-img"/>
+<br/>
+<img src="./image/字段回收站.png" class="pc-img"/>
+
+
 ## 工作台
 极智云表单引擎与工作台配合，可为企业量身定制搭建满足企业需求的信息化应用系统。
 
