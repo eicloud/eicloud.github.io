@@ -15,41 +15,41 @@ https://cloud.eintelli.cn
 [返回表单文档](../doc.md)
 
 ## 卡片视图
-<img src="./image/card-view.png" class="img-border"/>
+<img src="./image/card-view.png" class="img-border" loading="lazy"/>
 <br/>
 
 ## 卡片视图-小图
-<img src="./image/card-view-small.png" class="img-border"/>
+<img src="./image/card-view-small.png" class="img-border" loading="lazy"/>
 <br/>
 
 ## 卡片视图-配置
-<img src="./image/card-view-config.png" class="img-border"/>
+<img src="./image/card-view-config.png" class="img-border" loading="lazy"/>
 <br/>
 
 ## 卡片视图-图片左侧布局
-<img src="./image/card-view-left.png" class="img-border"/>
+<img src="./image/card-view-left.png" class="img-border" loading="lazy"/>
 <br/>
 
 ## 卡片视图-图片左侧布局-小图
-<img src="./image/card-view-left-small.png" class="img-border"/>
+<img src="./image/card-view-left-small.png" class="img-border" loading="lazy"/>
 <br/>
 
 ## 卡片视图-图片左侧布局-大图
-<img src="./image/card-view-left-big.png" class="img-border"/>
+<img src="./image/card-view-left-big.png" class="img-border" loading="lazy"/>
 <br/>
 
 ## 卡片视图-图片右侧布局
-<img src="./image/card-view-right.png" class="img-border"/>
+<img src="./image/card-view-right.png" class="img-border" loading="lazy"/>
 <br/>
 
 ## 表格视图
-<img src="./image/table-view.png" class="img-border"/>
+<img src="./image/table-view.png" class="img-border" loading="lazy"/>
 <br/>
 
 ## 表格视图-配置
-<img src="./image/table-column-config.png" class="img-border"/>
+<img src="./image/table-column-config.png" class="img-border" loading="lazy"/>
 <br/>
 
 ## 表格视图-用户自定义显示列
-<img src="./image/table-view-show-field.png" class="img-border"/>
+<img src="./image/table-view-show-field.png" class="img-border" loading="lazy"/>
 <br/>

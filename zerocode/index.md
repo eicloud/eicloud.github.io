@@ -50,73 +50,73 @@ features:
 
 ## 登录
 <a href="https://cloud.eintelli.cn/weixin-login" target="_blank">微信扫码登录</a>
-<img src="./image/08-微信登录.png" class="pc-img"/>
+<img src="./image/08-微信登录.png" class="pc-img" loading="lazy"/>
 
 <a href="https://cloud.eintelli.cn/login" target="_blank">账号登录</a>
-<img src="./image/08-账号登录.png" class="pc-img"/>
+<img src="./image/08-账号登录.png" class="pc-img" loading="lazy"/>
 
 ## 工作台
 工作台 最近使用 收藏 应用
-<img src="./image/01-工作台.png" class="pc-img"/>
+<img src="./image/01-工作台.png" class="pc-img" loading="lazy"/>
 创建应用
-<img src="./image/01-工作台-创建应用.png" class="pc-img"/>
+<img src="./image/01-工作台-创建应用.png" class="pc-img" loading="lazy"/>
 
 ## 应用
 应用首页
-<img src="./image/02-应用.png" class="pc-img"/>
+<img src="./image/02-应用.png" class="pc-img" loading="lazy"/>
 应用添加表单、仪表盘、目录
-<img src="./image/02-应用-添加资源.png" class="pc-img"/>
+<img src="./image/02-应用-添加资源.png" class="pc-img" loading="lazy"/>
 用户菜单
-<img src="./image/02-应用-用户菜单.png" class="pc-img"/>
+<img src="./image/02-应用-用户菜单.png" class="pc-img" loading="lazy"/>
 快捷切换到其它应用或功能收藏
-<img src="./image/02-应用-切换.png" class="pc-img"/>
+<img src="./image/02-应用-切换.png" class="pc-img" loading="lazy"/>
 应用后台
-<img src="./image/04-应用后台-应用设置.png" class="pc-img"/>
+<img src="./image/04-应用后台-应用设置.png" class="pc-img" loading="lazy"/>
 
 ## 通讯录
 员工、组织架构、岗位
-<img src="./image/03-管理后台-通讯录.png" class="pc-img"/>
+<img src="./image/03-管理后台-通讯录.png" class="pc-img" loading="lazy"/>
 
 # 表单
 表单数据管理
-<img src="./image/07-表单-数据管理.png" class="pc-img"/>
+<img src="./image/07-表单-数据管理.png" class="pc-img" loading="lazy"/>
 表单数据筛选
-<img src="./image/07-表单-数据筛选.png" class="pc-img"/>
+<img src="./image/07-表单-数据筛选.png" class="pc-img" loading="lazy"/>
 表单数据创建
-<img src="./image/07-表单-数据创建.png" class="pc-img"/>
+<img src="./image/07-表单-数据创建.png" class="pc-img" loading="lazy"/>
 选择关联数据 按规则自动填充
 <video src="./image/07-表单-选择数据2.mp4" type="video/mp4" autoplay loop muted class="pc-img"/>
 表单数据修改
-<img src="./image/07-表单-数据修改.png" class="pc-img"/>
+<img src="./image/07-表单-数据修改.png" class="pc-img" loading="lazy"/>
 子表单
-<img src="./image/07-表单-子表单.png" class="pc-img"/>
+<img src="./image/07-表单-子表单.png" class="pc-img" loading="lazy"/>
 公式
-<img src="./image/07-表单-公式.png" class="pc-img"/>
+<img src="./image/07-表单-公式.png" class="pc-img" loading="lazy"/>
 公式
-<img src="./image/07-表单-公式2.png" class="pc-img"/>
+<img src="./image/07-表单-公式2.png" class="pc-img" loading="lazy"/>
 
 
 ## 查询表
-<img src="./image/05-查询表.png" class="pc-img"/>
+<img src="./image/05-查询表.png" class="pc-img" loading="lazy"/>
 查询表设计器
-<img src="./image/05-查询表-设计器.png" class="pc-img"/>
+<img src="./image/05-查询表-设计器.png" class="pc-img" loading="lazy"/>
 
 ## 仪表盘设计器
-<img src="./image/06-仪表盘-设计器.png" class="pc-img"/>
+<img src="./image/06-仪表盘-设计器.png" class="pc-img" loading="lazy"/>
 
 ## 流程
 流程中心 统一企业流程入口
-<img src="../flow/image/流程中心-发起流程.png" class="pc-img"/>
+<img src="../flow/image/流程中心-发起流程.png" class="pc-img" loading="lazy"/>
 发起流程
-<img src="../flow/image/流程中心-发起流程-提交.png" class="pc-img"/>
+<img src="../flow/image/流程中心-发起流程-提交.png" class="pc-img" loading="lazy"/>
 
 处理流程
-<img src="../flow/image/流程中心-处理表单.png" class="pc-img"/>
+<img src="../flow/image/流程中心-处理表单.png" class="pc-img" loading="lazy"/>
 流转图
-<img src="../flow/image/流程中心-处理表单-流转图.png" class="pc-img"/>
+<img src="../flow/image/流程中心-处理表单-流转图.png" class="pc-img" loading="lazy"/>
 
 流程设置
-<img src="../flow/image/流程设置-请假申请.png" class="pc-img"/>
+<img src="../flow/image/流程设置-请假申请.png" class="pc-img" loading="lazy"/>
 
 
 ## 联系我们

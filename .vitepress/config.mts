@@ -254,8 +254,15 @@ export default defineConfig({
             // // 英文名 → 保留原名 + 哈希（也可按需调整）
             // return 'assets/[name]-[hash][extname]'
           },
+          chunkFileNames: 'assets/chunks/[hash].js',
         },
       },
+    }
+  },
+
+  markdown: {
+    image: {
+      lazyLoading: true
     }
   },
 })

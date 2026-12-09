@@ -12,34 +12,34 @@ https://cloud.eintelli.cn/
 
 ## 微信登录
 <a href="https://cloud.eintelli.cn/weixin-login" target="_blank">微信扫码登录</a>
-<img src="./image/登录.jpg" class="mobile-img img-border"/>
+<img src="./image/登录.jpg" class="mobile-img img-border" loading="lazy"/>
 
 长按二维码图片 进入 登录助手
-<img src="./image/登录-2.jpg" class="mobile-img img-border"/>
+<img src="./image/登录-2.jpg" class="mobile-img img-border" loading="lazy"/>
 
 ## 工作台
-<img src="./image/工作台.jpg" class="mobile-img img-border"/>
+<img src="./image/工作台.jpg" class="mobile-img img-border" loading="lazy"/>
 
 ## 表单
 表单数据
-<img src="./image/表单-数据.jpg" class="mobile-img img-border"/>
+<img src="./image/表单-数据.jpg" class="mobile-img img-border" loading="lazy"/>
   
 表单编辑
-<img src="./image/表单-编辑.jpg" class="mobile-img img-border"/>
+<img src="./image/表单-编辑.jpg" class="mobile-img img-border" loading="lazy"/>
   
 下拉框
-<img src="./image/表单-下拉框.jpg" class="mobile-img img-border"/>
+<img src="./image/表单-下拉框.jpg" class="mobile-img img-border" loading="lazy"/>
   
 日期选择
-<img src="./image/表单-日期.jpg" class="mobile-img img-border"/>
+<img src="./image/表单-日期.jpg" class="mobile-img img-border" loading="lazy"/>
 
 ## 仪表盘
-<img src="./image/仪表盘-1.jpg" class="mobile-img img-border"/>
+<img src="./image/仪表盘-1.jpg" class="mobile-img img-border" loading="lazy"/>
 <br/>
-<img src="./image/仪表盘-2.jpg" class="mobile-img img-border"/>
+<img src="./image/仪表盘-2.jpg" class="mobile-img img-border" loading="lazy"/>
 
 ## 菜单
-<img src="./image/应用菜单.jpg" class="mobile-img img-border"/>
+<img src="./image/应用菜单.jpg" class="mobile-img img-border" loading="lazy"/>
 
 ## 联系我们
 请联系我们，竭诚为您提供专业信息化服务。  
@@ -47,4 +47,4 @@ https://cloud.eintelli.cn/
 
 联系电话：15928679486（祝先生）  
 微信二维码（请扫码添加）  
-<img src="/contact/wechat-qrcode-zj.png" class="img-border"/>
+<img src="/contact/wechat-qrcode-zj.png" class="img-border" loading="lazy"/>

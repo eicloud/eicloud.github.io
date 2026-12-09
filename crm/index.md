@@ -35,51 +35,51 @@ features:
 
 
 ## 产品
-<img src="./image/01-产品信息.png" class="pc-img"/>
+<img src="./image/01-产品信息.png" class="pc-img" loading="lazy"/>
 <br/>
-<img src="./image/01-产品分析.png" class="pc-img"/>
+<img src="./image/01-产品分析.png" class="pc-img" loading="lazy"/>
 
 ## 市场活动
-<img src="./image/02-市场活动.png" class="pc-img"/>
+<img src="./image/02-市场活动.png" class="pc-img" loading="lazy"/>
 
 ## 线索
-<img src="./image/02-线索.png" class="pc-img"/>
+<img src="./image/02-线索.png" class="pc-img" loading="lazy"/>
 <br/>
-<img src="./image/02-线索分析.png" class="pc-img"/>
+<img src="./image/02-线索分析.png" class="pc-img" loading="lazy"/>
 
 ## 客户
-<img src="./image/03-客户.png" class="pc-img"/>
+<img src="./image/03-客户.png" class="pc-img" loading="lazy"/>
 <br/>
-<img src="./image/03-客户联系人.png" class="pc-img"/>
+<img src="./image/03-客户联系人.png" class="pc-img" loading="lazy"/>
 <br/>
-<img src="./image/03-客户转化分析.png" class="pc-img"/>
+<img src="./image/03-客户转化分析.png" class="pc-img" loading="lazy"/>
 <br/>
-<img src="./image/03-客户画像分析.png" class="pc-img"/>
+<img src="./image/03-客户画像分析.png" class="pc-img" loading="lazy"/>
 
 ## 商机
-<img src="./image/04-商机.png" class="pc-img"/>
+<img src="./image/04-商机.png" class="pc-img" loading="lazy"/>
 <br/>
-<img src="./image/04-商机2.png" class="pc-img"/>
+<img src="./image/04-商机2.png" class="pc-img" loading="lazy"/>
 <br/>
-<img src="./image/04-商机3.png" class="pc-img"/>
+<img src="./image/04-商机3.png" class="pc-img" loading="lazy"/>
 <br/>
-<img src="./image/04-商机分析.png" class="pc-img"/>
+<img src="./image/04-商机分析.png" class="pc-img" loading="lazy"/>
 
 ## 销售订单
-<img src="./image/05-销售订单.png" class="pc-img"/>
+<img src="./image/05-销售订单.png" class="pc-img" loading="lazy"/>
 <br/>
-<img src="./image/05-销售订单分析.png" class="pc-img"/>
+<img src="./image/05-销售订单分析.png" class="pc-img" loading="lazy"/>
 
 ## 开票
-<img src="./image/06-开票.png" class="pc-img"/>
+<img src="./image/06-开票.png" class="pc-img" loading="lazy"/>
 
 ## 回款
-<img src="./image/06-回款.png" class="pc-img"/>
+<img src="./image/06-回款.png" class="pc-img" loading="lazy"/>
 
 ## 财务统计
-<img src="./image/06-收入统计.png" class="pc-img"/>
+<img src="./image/06-收入统计.png" class="pc-img" loading="lazy"/>
 <br/>
-<img src="./image/06-支出统计.png" class="pc-img"/>
+<img src="./image/06-支出统计.png" class="pc-img" loading="lazy"/>
 
 <style scoped>
 .pc-img {

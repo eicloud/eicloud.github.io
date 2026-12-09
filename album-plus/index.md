@@ -111,109 +111,109 @@ h5版（手机浏览器使用）：https://m.album.eintelli.cn/ <br/>
 快速制作报价方案，一键生成报价清单，赋能企业产品销售。
 
 ## 1.登录
-<img src="./image/电脑版/01-登录.png" class="img-border"/>
+<img src="./image/电脑版/01-登录.png" class="img-border" loading="lazy"/>
 
 
 ## 2.主页
-<img src="./image/电脑版/02-主页.png" class="img-border"/>
+<img src="./image/电脑版/02-主页.png" class="img-border" loading="lazy"/>
 
 
 ## 3.产品库
-<img src="./image/电脑版/03-产品库.png" class="img-border"/>
+<img src="./image/电脑版/03-产品库.png" class="img-border" loading="lazy"/>
 <br/>
 产品库-长图
-<img src="./image/电脑版/03-产品库-长图.png" class="img-border"/>
+<img src="./image/电脑版/03-产品库-长图.png" class="img-border" loading="lazy"/>
 
 ### 产品库-产品筛选
-<img src="./image/电脑版/03-产品库-系列颜色过虑.png" class="img-border"/>
+<img src="./image/电脑版/03-产品库-系列颜色过虑.png" class="img-border" loading="lazy"/>
 
 
 ## 4.产品详情
-<img src="./image/电脑版/04-产品详情.png" class="img-border"/>
+<img src="./image/电脑版/04-产品详情.png" class="img-border" loading="lazy"/>
 <br/>
-<img src="./image/电脑版/04-产品详情-详情.png" class="img-border"/>
+<img src="./image/电脑版/04-产品详情-详情.png" class="img-border" loading="lazy"/>
 
 ### 产品详情-下载图库PDF
-<img src="./image/电脑版/04-产品详情-下载图库.png" class="img-border"/>
+<img src="./image/电脑版/04-产品详情-下载图库.png" class="img-border" loading="lazy"/>
 
 ### 图库
-<img src="./image/电脑版/04-产品图库.png" class="img-border"/>
+<img src="./image/电脑版/04-产品图库.png" class="img-border" loading="lazy"/>
 
 
 ## 5.分享产品
-<img src="./image/电脑版/04-产品详情-分享产品.png" class="img-border"/>
+<img src="./image/电脑版/04-产品详情-分享产品.png" class="img-border" loading="lazy"/>
 
 ### 分享产品-修改图片
-<img src="./image/电脑版/04-产品详情-分享产品-改图.png" class="img-border"/>
+<img src="./image/电脑版/04-产品详情-分享产品-改图.png" class="img-border" loading="lazy"/>
 
 ### 分享产品-调价
-<img src="./image/电脑版/04-产品详情-分享产品-调价.png" class="img-border"/>
+<img src="./image/电脑版/04-产品详情-分享产品-调价.png" class="img-border" loading="lazy"/>
 
 ### 分享产品-显示字段
-<img src="./image/电脑版/04-产品详情-分享产品-显示字段.png" class="img-border"/>
+<img src="./image/电脑版/04-产品详情-分享产品-显示字段.png" class="img-border" loading="lazy"/>
 
 
 ## 6.方案设计
 ### 进入方案设计状态
-<img src="./image/电脑版/05-方案编辑-编辑中状态.png" class="img-border"/>
+<img src="./image/电脑版/05-方案编辑-编辑中状态.png" class="img-border" loading="lazy"/>
 
 ### 方案设计-空间产品
-<img src="./image/电脑版/05-方案编辑.png" class="img-border"/>
+<img src="./image/电脑版/05-方案编辑.png" class="img-border" loading="lazy"/>
 
 ### 方案设计-空间产品-详细信息
-<img src="./image/电脑版/05-方案编辑-展开.png" class="img-border"/>
+<img src="./image/电脑版/05-方案编辑-展开.png" class="img-border" loading="lazy"/>
 
 ### 方案设计-空间产品-改价
-<img src="./image/电脑版/05-方案编辑-改价.png" class="img-border"/>
+<img src="./image/电脑版/05-方案编辑-改价.png" class="img-border" loading="lazy"/>
 
 ### 方案设计-空间产品-自定义产品
-<img src="./image/电脑版/05-方案编辑-快速自定义产品.png" class="img-border"/>
+<img src="./image/电脑版/05-方案编辑-快速自定义产品.png" class="img-border" loading="lazy"/>
 
 ### 方案设计-预览
-<img src="./image/电脑版/05-方案编辑-预览.png" class="img-border"/>
+<img src="./image/电脑版/05-方案编辑-预览.png" class="img-border" loading="lazy"/>
 <br/>
 预览-长图<br/>
-<img src="./image/电脑版/05-方案编辑-预览-长图.png" class="img-border"/>
+<img src="./image/电脑版/05-方案编辑-预览-长图.png" class="img-border" loading="lazy"/>
 
 
 ## 7.报价清单
 ### 报价清单-配置
-<img src="./image/电脑版/05-方案编辑-报价清单配置.png" class="img-border"/>
+<img src="./image/电脑版/05-方案编辑-报价清单配置.png" class="img-border" loading="lazy"/>
 
 ### 报价清单-分享
-<img src="./image/电脑版/05-方案编辑-报价清单分享.png" class="img-border"/>
+<img src="./image/电脑版/05-方案编辑-报价清单分享.png" class="img-border" loading="lazy"/>
 
 ### 报价清单-导出excel
-<img src="./image/电脑版/05-方案编辑-报价清单导出excel.png" class="img-border"/>
+<img src="./image/电脑版/05-方案编辑-报价清单导出excel.png" class="img-border" loading="lazy"/>
 
 
 ## 8.产品管理
 ### 产品管理-创建
-<img src="./image/电脑版/06-产品管理-创建.png" class="img-border"/>
+<img src="./image/电脑版/06-产品管理-创建.png" class="img-border" loading="lazy"/>
 
 ### 产品管理-批量导入
 下载模板（excel或zip模板二选一）
-<img src="./image/电脑版/06-产品管理-批量导入2.png" class="img-border"/>
+<img src="./image/电脑版/06-产品管理-批量导入2.png" class="img-border" loading="lazy"/>
 <br/>
 填充数据到模板
-<img src="./image/电脑版/06-产品管理-批量导入.png" class="img-border"/>
+<img src="./image/电脑版/06-产品管理-批量导入.png" class="img-border" loading="lazy"/>
 <br/>
 导入成功
-<img src="./image/电脑版/06-产品管理-批量导入3.png" class="img-border"/>
+<img src="./image/电脑版/06-产品管理-批量导入3.png" class="img-border" loading="lazy"/>
 
 ### 产品管理-图库管理
 全部图
-<img src="./image/电脑版/06-产品管理-图库管理.png" class="img-border"/>
+<img src="./image/电脑版/06-产品管理-图库管理.png" class="img-border" loading="lazy"/>
 <br/>
 产品图
-<img src="./image/电脑版/06-产品管理-图库管理-产品图.png" class="img-border"/>
+<img src="./image/电脑版/06-产品管理-图库管理-产品图.png" class="img-border" loading="lazy"/>
 
 
 ## 9.工程案例
-<img src="./image/电脑版/07-工程案例.png" class="img-border"/>
+<img src="./image/电脑版/07-工程案例.png" class="img-border" loading="lazy"/>
 
 ## 10.品牌资料
-<img src="./image/电脑版/08-品牌资料.png" class="img-border"/>
+<img src="./image/电脑版/08-品牌资料.png" class="img-border" loading="lazy"/>
 
 ## 手机端功能清单
 

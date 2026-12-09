@@ -21,41 +21,41 @@ https://cloud.eintelli.cn
 ## 项目
 
 ### 项目列表
-<img src="./image/project-list.png" class="img-border"/>
+<img src="./image/project-list.png" class="img-border" loading="lazy"/>
 <br/>
 
 ### 项目编辑
-<img src="./image/project-edit.png" class="img-border"/>
+<img src="./image/project-edit.png" class="img-border" loading="lazy"/>
 <br/>
 
 ### 项目看板-状态维度
-<img src="./image/project-kanban-status.png" class="img-border"/>
+<img src="./image/project-kanban-status.png" class="img-border" loading="lazy"/>
 <br/>
 
 ### 项目看板-负责人维度
-<img src="./image/project-kanban-user.png" class="img-border"/>
+<img src="./image/project-kanban-user.png" class="img-border" loading="lazy"/>
 
 
 ## 任务
 
 ### 任务列表
-<img src="./image/task-list.png" class="img-border"/>
+<img src="./image/task-list.png" class="img-border" loading="lazy"/>
 <br/>
 
 ### 任务列表-手机端
-<img src="./image/task-list-mobile.jpg" class="img-border mobile-img"/>
+<img src="./image/task-list-mobile.jpg" class="img-border mobile-img" loading="lazy"/>
 <br/>
 
 ### 任务看板-状态维度
-<img src="./image/task-kanban-status.png" class="img-border"/>
+<img src="./image/task-kanban-status.png" class="img-border" loading="lazy"/>
 <br/>
 
 ### 任务看板-负责人维度
-<img src="./image/task-kanban-user.png" class="img-border"/>
+<img src="./image/task-kanban-user.png" class="img-border" loading="lazy"/>
 <br/>
 
 ### 任务编辑-手机端
-<img src="./image/task-edit-mobile.jpg" class="img-border mobile-img"/>
+<img src="./image/task-edit-mobile.jpg" class="img-border mobile-img" loading="lazy"/>
 <br/>
-<img src="./image/task-edit-mobile2.jpg" class="img-border mobile-img"/>
+<img src="./image/task-edit-mobile2.jpg" class="img-border mobile-img" loading="lazy"/>
 <br/>

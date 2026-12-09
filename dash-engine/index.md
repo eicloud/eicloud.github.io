@@ -18,24 +18,24 @@ https://cloud.eintelli.cn
 下面用产品分析实际业务场景展示仪表盘引擎功能和特点。
 
 ## 产品分析-仪表盘
-<img src="./image/产品分析-运行.png" class="pc-img"/>
+<img src="./image/产品分析-运行.png" class="pc-img" loading="lazy"/>
 <br/>
-<img src="./image/产品分析-运行2.png" class="pc-img"/>
+<img src="./image/产品分析-运行2.png" class="pc-img" loading="lazy"/>
 
 ## 产品分析-设计-销售数量趋势-折线图
-<img src="./image/产品分析-设计-销售数量趋势.png" class="pc-img"/>
+<img src="./image/产品分析-设计-销售数量趋势.png" class="pc-img" loading="lazy"/>
 
 ## 产品分析-设计-产品销售额TOP5-柱状图
-<img src="./image/产品分析-设计-产品销售额TOP5.png" class="pc-img"/>
+<img src="./image/产品分析-设计-产品销售额TOP5.png" class="pc-img" loading="lazy"/>
 
 ## 产品分析-设计-产品销售数量-地图
-<img src="./image/产品分析-设计-产品销售数量地图.png" class="pc-img"/>
+<img src="./image/产品分析-设计-产品销售数量地图.png" class="pc-img" loading="lazy"/>
 
 ## 产品分析-设计-产品销量分布-饼图
-<img src="./image/产品分析-设计-产品销量分布.png" class="pc-img"/>
+<img src="./image/产品分析-设计-产品销量分布.png" class="pc-img" loading="lazy"/>
 
 ## 产品分析-设计-透视表
-<img src="./image/产品分析-设计-透视表.png" class="pc-img"/>
+<img src="./image/产品分析-设计-透视表.png" class="pc-img" loading="lazy"/>
 
 <style scoped>
 .pc-img {
