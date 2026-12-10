@@ -138,6 +138,62 @@
             </div>
         </div>
     </section>
+
+    <!-- 超级图册 -->
+    <section class="section features-section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-label">图册</span>
+          <h2 class="section-title">超级图册系统</h2>
+          <p class="section-subtitle">产品库数字化管理，一键生成设计方案与报价清单，专属链接即时分享给客户，随时随地在线查看与沟通，高效提升工作效率，塑造专业品牌形象</p>
+          <a href="/album-plus/">
+            <img src="/logo-album-plus.png" loading="lazy" class="img-border"/>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 表单引擎 -->
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-label">表单</span>
+          <h2 class="section-title">表单引擎</h2>
+          <p class="section-subtitle">20+ 专业组件 · 可视化公式 · 动态数据联动 · 智能显隐规则</p>
+          <a href="/form-engine/">
+            <img src="./flow/image/流程表单-开票申请.png" loading="lazy" class="img-border"/>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 流程引擎 -->
+    <section class="section features-section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-label">流程</span>
+          <h2 class="section-title">流程引擎</h2>
+          <p class="section-subtitle">审批流程可视化配置，按流程节点灵活配置审批权限和字段权限，流转状态图形展示。</p>
+          <a href="/flow/">
+            <img src="./flow/image/流程表单-开票申请-流程设置.png" loading="lazy" class="img-border"/>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 仪表盘 -->
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-label">仪表盘</span>
+          <h2 class="section-title">仪表盘</h2>
+          <p class="section-subtitle">支持通过直观的拖拽方式快速搭建业务仪表盘，实现所见即所得的编辑体验。</p>
+          <a href="/dash-engine/">
+            <img src="./dash-engine/image/产品分析-运行.png" loading="lazy" class="img-border"/>
+          </a>
+        </div>
+      </div>
+    </section>
     
     <!-- ==================== 核心优势 ==================== -->
     <section class="section features-section" id="features">
@@ -236,7 +292,7 @@
             <p style="margin-top:1.2rem;font-size:0.85rem;color:rgba(255,255,255,0.5);">或致电：15928679486（祝先生，微信同手机号） · 7*24小时为您服务</p>
         </div>
     </section>
-    
+
     <FooterJZRC />
   </div>
 </template>
